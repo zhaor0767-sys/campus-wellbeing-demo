@@ -1,0 +1,4 @@
+:HL["/campus-wellbeing-demo/_next/static/chunks/0kmrol2jxeg-7.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"section","t":"d","k":"points","s":[]},"h":96,"c":"$Q2"}]]
+0:{"b":"SjthirW1aFiuwyLVJSKDY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
